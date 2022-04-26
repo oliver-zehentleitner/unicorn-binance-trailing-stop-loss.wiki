@@ -1,1 +1,3 @@
 Conda-Forge feedstock: https://github.com/conda-forge/ubtsl-feedstock
+
+Alias module: https://github.com/LUCIT-Systems-and-Development/ubtsl
