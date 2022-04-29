@@ -11,7 +11,7 @@ Alias module:
 
 ### Packageing
 1. Update Version in Changelog, Sphinx config.py, InnoSetup setup-script-ubtsl-bot.iss and Manager
-2. ./pypi/crate_wheel.sh
+2. ./pypi/create_wheel.sh
 3. ./pypi/upload_wheel.sh
-3. In Windows VM do `.\bot\create_win_exe.bat`
+3. In Windows VM do `.\bot\create_win_exe.bat` and then `"c:\Program Files (x86)\Inno Setup 6\ISCC.exe" "bot\InnoSetup\setup-script-ubtsl-bot.iss"`
 4. Create Github Release and upload files
