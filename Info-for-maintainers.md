@@ -14,6 +14,6 @@ Alias module:
 2. [Create docs](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/How-to-create-docs%3F)
 3. ./pypi/create_wheel.sh
 4. ./pypi/upload_wheel.sh
-5. In Windows VM do `.\bot\create_win_exe.bat` and then `"c:\Program Files (x86)\Inno Setup 6\ISCC.exe" "bot\InnoSetup\setup-script-ubtsl-bot.iss"` -> code signing!
+5. In Windows VM do `.\bot\create_win_exe.bat` (EDIT VERSION!) and then `"c:\Program Files (x86)\Inno Setup 6\ISCC.exe" "bot\InnoSetup\setup-script-ubtsl-bot.iss"` -> code signing!
 6. Create Github Release and upload files
 7. Edit discussion title (add version)
