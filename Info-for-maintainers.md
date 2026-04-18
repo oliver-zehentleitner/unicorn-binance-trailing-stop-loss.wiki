@@ -4,6 +4,7 @@
 4. commit
 5. https://github.com/oliver-zehentleitner/unicorn-binance-trailing-stop-loss/actions/workflows/build_wheels.yml
 6. https://github.com/conda-forge/unicorn-binance-trailing-stop-loss-feedstock
+7. add dev
 
 Alias module:
 - https://github.com/oliver-zehentleitner/ubtsl
